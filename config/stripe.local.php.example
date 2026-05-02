@@ -1,0 +1,9 @@
+<?php
+
+/**
+ * Copy to stripe.local.php (gitignored) to set Stripe keys in config instead of .env.
+ */
+return [
+    'key' => '',
+    'secret' => '',
+];

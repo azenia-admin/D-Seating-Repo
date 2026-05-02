@@ -1,0 +1,94 @@
+# 🟨 PARTIAL points (from `Azenia_PRD_Detailed_Final.md`)
+
+Source: `Azenia_PRD_Detailed_Final.md` — lines containing `🟨 PARTIAL`.
+
+- L29: The core product differentiator shall be the organizer-facing venue designer and real-time reserved seating engine... 🟨 PARTIAL (seat planner exists; full parity not fully audited)
+- L39: Support payment collection via Stripe for cards and support offline payment collection via cash and check. 🟨 PARTIAL (Stripe + offline exist; full Stripe edge cases not audited)
+- L65: The platform shall support three primary role categories in MVP... 🟨 PARTIAL (roles exist; fine-grained restrictions are limited)
+- L67: The MVP shall support invited team members at the event level for operational functions... 🟨 PARTIAL (team members exist; some restrictions are not modeled)
+- L81: Can see tickets, ticket types, floor plans, discount codes, prices... 🟨 PARTIAL (core inspection exists; not every organizer screen is mirrored in admin)
+- L87: Can configure the public event website and content. 🟨 PARTIAL (website builder exists; some modules content is UI-only/todo)
+- L125: The platform shall support two distinct entry points... 🟨 PARTIAL (public entry exists, but not true subdomain)
+- L149: This screen should visually resemble the organizer dashboard references... 🟨 PARTIAL (functionally complete; exact visual match may differ)
+- L179: Fundraising enables fundraising tools. 🟨 PARTIAL (core pages exist; full fundraising tools scope not fully audited)
+- L181: Expo enables exhibitor-oriented content and navigation tab visibility. 🟨 PARTIAL (navigation/tab gating exists; exhibitor data module not implemented)
+- L185: Networking enables networking-related content areas. 🟨 PARTIAL (Meetings pages exist; networking features are UI-only)
+- L189: If the organizer selected Fundraising... fundraising tools... 🟨 PARTIAL (fundraising tool selection persists; not all tools implemented)
+- L193: The organizer shall enter the base event details... subdomain format... 🟨 PARTIAL (slug + uniqueness enforced; true subdomain URL not implemented)
+- L201: The event record shall be created at this step and the URL reserved immediately. 🟨 PARTIAL (event is created; subdomain reservation not implemented)
+- L205: Once the wizard is completed... event URL must already exist... 🟨 PARTIAL (preview exists; URL is path-based)
+- L240: After creation, each event shall have an overview dashboard... 🟨 PARTIAL (dashboard exists; some metrics/panels may be incomplete)
+- L252: Organizer summary. 🟨 PARTIAL
+- L258: Quick actions such as Create Tickets... Add Team Members. 🟨 PARTIAL (core shortcuts exist; depends on modules)
+- L260: Registration summary including ticket count, tickets sold, attendees... 🟨 PARTIAL
+- L262: Feature availability/status panel. 🟨 PARTIAL
+- L288: Overview reflects registration and attendee data as orders are created. 🟨 PARTIAL
+- L301: Analytics 🟨 PARTIAL (UI-only / gated)
+- L311: Event Content 🟨 PARTIAL
+- L315: Sponsors 🟨 PARTIAL (UI-only / gated)
+- L317: Meetings 🟨 PARTIAL (UI-only / gated)
+- L319: Engage 🟨 PARTIAL (UI-only)
+- L321: Settings 🟨 PARTIAL
+- L346: The Event Details page shall expose the foundational event configuration fields... 🟨 PARTIAL
+- L352: Organizer 🟨 PARTIAL
+- L362: Event Type if applicable 🟨 PARTIAL
+- L366: Event Logo image 🟨 PARTIAL
+- L370: The Event Details page shall reflect which event modules are active... 🟨 PARTIAL
+- L376: Private Event toggle... 🟨 PARTIAL
+- L378: Pre-event access start timing... 🟨 PARTIAL
+- L388: Organizer can edit event name, timing, location, and branding from Event Details. 🟨 PARTIAL
+- L392: Changes save correctly and propagate to public event pages where relevant. 🟨 PARTIAL
+- L400: 9. Event Design Module and Public Website Builder 🟨 PARTIAL
+- L404: Event Design is a crucial module... 🟨 PARTIAL
+- L408: Supports a basic website builder experience with a live preview area. 🟨 PARTIAL
+- L410: Allows selecting or applying a base theme/template. 🟨 PARTIAL
+- L414: Allows rich text editing of the About/Description content... 🟨 PARTIAL
+- L416: Allows editing of event hero/header image and event card image. 🟨 PARTIAL
+- L418: Shows a preview of the event registration card... 🟨 PARTIAL
+- L422: The website builder must stay synchronized with data entered elsewhere... 🟨 PARTIAL
+- L424: About tab content comes from Event Design rich text content. 🟨 PARTIAL
+- L434: Venue Map may eventually connect to venue or seating output where appropriate. 🟨 PARTIAL
+- L442: The event public page shall behave according to the final registration state rules below. 🟨 PARTIAL
+- L447: Published - Registration Opens Later... 🟨 PARTIAL
+- L450: Published - Registration Closed... 🟨 PARTIAL
+- L451: Published - Event Ended... 🟨 PARTIAL
+- L453: The public page shall show a price range rather than only the lowest ticket price. 🟨 PARTIAL
+- L457: As an organizer, I want to visually design the event landing page... 🟨 PARTIAL
+- L459: As an organizer, I want other configured event modules to automatically appear... 🟨 PARTIAL
+- L465: Organizer can edit About content with rich text controls. 🟨 PARTIAL
+- L467: Organizer can change event images and website appearance settings available in MVP. 🟨 PARTIAL
+- L469: The public page reflects synchronized content from other modules. 🟨 PARTIAL
+- L471: Register button state follows registration availability rules. 🟨 PARTIAL
+- L488: Under Event Design... venue designer... 🟨 PARTIAL
+- L496: Support common venue objects such as seats, tables... 🟨 PARTIAL
+- L502: Allow alignment, selection, movement, and section mapping... 🟨 PARTIAL
+- L518: If tickets are already on sale... warn before destructive seating changes. 🟨 PARTIAL
+- L520: Existing sold seat assignments must not be broken by layout changes. 🟨 PARTIAL
+- L540: The Registration module shall contain a ticket setup experience that closely mirrors... 🟨 PARTIAL
+- L634: Usage constraints if included later 🟨 PARTIAL (max uses supported; advanced constraints are limited)
+- L705: Seat legend showing available, selected, sold/unavailable, and held/reserved states... 🟨 PARTIAL
+- L733: The system should display remaining ticket counts where relevant. 🟨 PARTIAL
+- L737: Seat map must support pinch zoom and drag/pan on mobile. 🟨 PARTIAL
+- L739: Order summary must remain readable on smaller screens. 🟨 PARTIAL
+- L741: GA selectors and seat map interactions must remain usable on mobile without breaking layout. 🟨 PARTIAL
+- L799: Organizer/admin shall be able to manually keep seats blocked. 🟨 PARTIAL
+- L1245: Statuses update correctly when payment, cancellation, refund, or expiration actions occur. 🟨 PARTIAL (offline expiry is automated; other status transitions/refund edge cases still not fully verified)
+- L1261: For Stripe orders, organizer can issue full refund or partial refund. 🟨 PARTIAL (refund records exist; Stripe refunds not fully confirmed end-to-end)
+- L1267: If any attendee on the order has already checked in... require admin override. 🟨 PARTIAL (blocked; override not implemented)
+- L1317: Admin can see effectively everything a user would be able to do for support and administrative purposes. 🟨 PARTIAL
+- L1327: Admin can view event operational data equivalent to organizer-level visibility. 🟨 PARTIAL
+- L1385: Required event details must be populated. 🟨 PARTIAL
+- L1387: Event URL/subdomain must be valid and unique. 🟨 PARTIAL (slug uniqueness enforced; subdomain not implemented)
+- L1461: MVP implementation may leave extensibility hooks where practical. 🟨 PARTIAL
+- L1467: Everything should be built mobile-friendly... 🟨 PARTIAL
+- L1469: Responsive layouts for public event page, ticket selection, attendee forms, checkout, and check-in lookup. 🟨 PARTIAL
+- L1471: Seat map supports zoom and pan on mobile. 🟨 PARTIAL
+- L1473: Operational screens remain legible and usable on smaller widths where practical. 🟨 PARTIAL
+- L1479: As an attendee, I want to buy tickets from my phone without usability issues. 🟨 PARTIAL
+- L1481: As a check-in associate, I want lookup and scan workflows that function on mobile-capable devices if required. 🟨 PARTIAL
+- L1485: Core attendee purchase flow is responsive. 🟨 PARTIAL
+- L1487: Seat map interactions remain usable on mobile. 🟨 PARTIAL
+- L1489: Operational flows remain usable at common tablet/laptop breakpoints. 🟨 PARTIAL
+- L1505: Organizer uses venue designer to create seat inventory and map seats to ticket types. 🟨 PARTIAL (core seat planner exists; full parity not fully audited)
+- L1507: Organizer previews and publishes event. 🟨 PARTIAL (preview + publish readiness exists; full URL rules/subdomain not implemented)
+
